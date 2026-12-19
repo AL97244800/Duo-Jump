@@ -1,18 +1,22 @@
-# Duo Jump
+# Duo Jump XXV — L’Embuscade
 
-Jeu de plateforme coopératif pour deux joueurs.
+Moteur original V25 récupéré depuis la conversation, interface HTML adaptée à un hébergement autonome. Styles recréés. Aucun changement de gameplay intentionnel.
 
-## État du dépôt
-Le dépôt est initialisé. Le code complet de la version 25 reste à importer avant de développer la version 26. Ce dépôt ne contient pas encore de jeu exécutable.
+[Jouer sur GitHub Pages](https://al97244800.github.io/Duo-Jump/) (si le déploiement est activé).
 
-## Commandes prévues
+## Fichiers
+- index.html : interface
+- game.js : moteur original V25
+- style.css : styles autonomes
+
+## Commandes
 | Action | Bleu | Orange |
 |---|---|---|
-| Déplacement | Q/D | Flèches gauche/droite |
-| Saut | Z | Flèche haut |
+| Déplacement | Q/D | ←/→ |
+| Saut | Z | ↑ |
 | Épée | F | K |
 | Dash | G | L |
 | Sphère | H | M |
 
-## Développement
-Conserver la version 25 comme référence, puis intégrer les évolutions dans des commits séparés. Hébergement prévu via GitHub Pages.
+## État
+V25 importée, test complet en navigateur restant à effectuer. V26 à développer séparément.
